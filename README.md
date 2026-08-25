@@ -1,4 +1,4 @@
-# <Geronimo Pose>
+# Geronimo Pose
 
 Final-year Systems Engineering student (UNICEN, Argentina). I build LLM applications
 and the backend systems that hold them up.
