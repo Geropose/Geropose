@@ -1,62 +1,38 @@
 # Geronimo Pose
 
-Final-year Systems Engineering student (UNICEN, Argentina). I build LLM applications
-and the backend systems that hold them up.
-
-Most of my work is about the same thing: making non-deterministic systems behave
-predictably. Agents that keep running when the provider fails, retrieval that refuses
-to answer instead of inventing a price, pipelines that don't pay twice for work they
-already did.
+Backend developer building LLM applications. I design the failure path
+before the happy path: agents that survive provider outages, retrieval
+that abstains instead of inventing, and distributed services measured
+against their quality targets.
 
 ## Selected projects
 
 **[multi-provider-agent](https://github.com/Geropose/multi-provider-agent)** —
-A GAIA benchmark agent running on five interchangeable LLM backends, with a retry layer
-that classifies provider failures by what actually fixes them. Scores 12/20; the local
-scoring harness predicted the official grader exactly.
-
-**[n8n-growth-automation](https://github.com/Geropose/n8n-growth-automation)** —
-Four automation systems delivered to freelance clients, including a WhatsApp RAG agent
-over insurance policies that ran in production. ~99 KB of hand-written JavaScript for
-the parts no-code tools don't cover.
+A GAIA benchmark agent on five interchangeable LLM backends that classifies provider
+failures and retries or rotates accordingly. Scores 12/20; the local scoring harness
+matched the official grader exactly.
 
 **[grounded-faq-rag](https://github.com/Geropose/grounded-faq-rag)** —
-A closed-domain RAG assistant in Spanish that abstains before calling the LLM when no
-retrieved chunk clears the similarity threshold. Hallucinated prices are impossible by
-construction, not unlikely.
+A Spanish-language FAQ assistant with a similarity gate that rejects unsupported
+questions before the LLM call. On the held-out test split, 8 of 8 out-of-domain
+questions ended without an answer.
 
-**[deferred-pricing-engine](https://github.com/Geropose/deferred-pricing-engine)** —
-Pricing logic migrated from a legacy desktop ERP to scheduled SQL Server stored
-procedures. Published as an anonymized case study, including a catalogue of the 26
-defects I found auditing my own code.
+**[travel-itinerary-microservices](https://github.com/Geropose/travel-itinerary-microservices)** —
+Two-region, event-driven microservices for travel itineraries, built by a team of four
+(my part: platform, security and quality measurement). 7 of 12 quality targets met;
+dashboard p95 of 6.6 ms at 500 requests/s.
 
-**[NGO-Volunteer-Management](https://github.com/Geropose/NGO-Volunteer-Management)** —
-Laravel + PostgreSQL case-management system built solo for a pediatric oncology NGO and
-deployed. Entity inheritance over a shared `persona` table, PostgreSQL views as read
-models.
+**[n8n-growth-automation](https://github.com/Geropose/n8n-growth-automation)** —
+A WhatsApp RAG agent over health-insurance policies that escalates out-of-scope
+questions to a human, plus three lead-enrichment pipelines for freelance clients.
+The agent ran in production with real users.
 
 ## Stack
 
-Python · FastAPI · LangChain · smolagents · Qdrant / Pinecone · PostgreSQL · SQL Server ·
-TypeScript · Laravel · n8n · Docker
+Python · TypeScript · Node.js · FastAPI · smolagents · LiteLLM · LangChain · Ollama ·
+Qdrant · Pinecone · PostgreSQL · Redis · RabbitMQ · Docker · n8n
 
-## Now
+## Contact
 
-Finishing my degree (mid-2027). Working through agent frameworks, RAG evaluation and
-LLM observability. 
-Open to AI Engineer and backend roles.
-
-<!--
-**Geropose/Geropose** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[LinkedIn](https://www.linkedin.com/in/geronimo-pose-76a5a617a/) ·
+[pose.gero@gmail.com](mailto:pose.gero@gmail.com)
