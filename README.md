@@ -12,6 +12,11 @@ A GAIA benchmark agent on five interchangeable LLM backends that classifies prov
 failures and retries or rotates accordingly. Scores 12/20; the local scoring harness
 matched the official grader exactly.
 
+**[padel-match-analyst](https://github.com/Geropose/padel-match-analyst)** —
+A LangGraph agent that answers questions about a padel match only with numbers computed
+from player positions, and abstains or asks when the data cannot answer. On the test
+split: 9/10 quantitative answers correct, 10/10 unanswerable questions declined.
+
 **[grounded-faq-rag](https://github.com/Geropose/grounded-faq-rag)** —
 A Spanish-language FAQ assistant with a similarity gate that rejects unsupported
 questions before the LLM call. On the held-out test split, 8 of 8 out-of-domain
@@ -29,8 +34,8 @@ The agent ran in production with real users.
 
 ## Stack
 
-Python · TypeScript · Node.js · FastAPI · smolagents · LiteLLM · LangChain · Ollama ·
-Qdrant · Pinecone · PostgreSQL · Redis · RabbitMQ · Docker · n8n
+Python · TypeScript · Node.js · FastAPI · LangGraph · LangChain · smolagents · LiteLLM ·
+Ollama · Langfuse · Qdrant · Pinecone · PostgreSQL · Redis · RabbitMQ · Docker · n8n
 
 ## Contact
 
